@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scroll Up</string>
+    <string name="service_label">Scroll Up: tap top to scroll</string>
+    <string name="service_description">Tap the very top of the screen (the status bar) to scroll the current app back to the top, like on iOS. Swiping down from the top still opens your notifications. Scroll Up reads which part of the screen can scroll so it can scroll it for you. It does not collect, store, or send any data.</string>
+    <string name="intro">Tap the status bar at the top of the screen to jump back to the top of whatever you are reading.</string>
+    <string name="status_on">Service is ON</string>
+    <string name="status_off">Service is OFF. Turn it on in Accessibility settings.</string>
+    <string name="open_settings">Open Accessibility settings</string>
+    <string name="settings_hint">In Accessibility settings, find \"Scroll Up\" under Downloaded apps (or Installed services), then switch it on. On Android 13+ you may first need to open App info, tap the ⋮ menu and choose \"Allow restricted settings\" if you installed the APK yourself.</string>
+    <string name="pref_show_area">Show the tap area (for testing)</string>
+    <string name="pref_haptics">Vibrate on tap</string>
+    <string name="pref_height">Tap area height</string>
+</resources>

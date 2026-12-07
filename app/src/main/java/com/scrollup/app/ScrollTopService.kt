@@ -126,8 +126,10 @@ class ScrollTopService : AccessibilityService(), SharedPreferences.OnSharedPrefe
             PixelFormat.TRANSLUCENT,
         )
         lp.gravity = Gravity.TOP or Gravity.START
-        lp.layoutInDisplayCutoutMode =
-            WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            lp.layoutInDisplayCutoutMode =
+                WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             lp.fitInsetsTypes = 0
             lp.layoutInDisplayCutoutMode =
